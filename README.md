@@ -4,11 +4,11 @@
 
 📍 Leeds, United Kingdom
 
-[LinkedIn](https://www.linkedin.com/in/neparsha/) • [GitHub](https://github.com/neparsha) • Discord: `Neparsa`
+[LinkedIn](https://www.linkedin.com/in/neparsha/) • [GitHub](https://github.com/neparsha) • [Discord](https://discord.com/users/YOUR_USER_ID)
 
 ## About Me
 
-I am a first-year Computer Science student interested in Artificial Intelligence and Software Development. I enjoy learning new technologies, solving problems and building practical projects to improve my programming skills.
+I am a first-year Computer Science student interested in Artificial Intelligence and Software Development. I enjoy exploring new technologies, solving problems and building practical projects to improve my programming skills.
 
 ## Education
 
@@ -34,13 +34,7 @@ I am a first-year Computer Science student interested in Artificial Intelligence
 ## My Learning Goals
 
 - Improve my Python programming skills.
-- Learn Object-Oriented Programming.
 - Explore Artificial Intelligence and Machine Learning.
-- Build practical software applications.
-- Improve my problem-solving skills.
-
-## Connect With Me
-
-- **LinkedIn:** [Sangharsha Sapkota](https://www.linkedin.com/in/neparsha/)
-- **GitHub:** [neparsha](https://github.com/neparsha)
-- **Discord:** `Neparsa`
+- Learn Data Structures and Algorithms.
+- Build real-world software applications.
+- Develop stronger problem-solving skills.
