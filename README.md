@@ -1,40 +1,23 @@
 # Hi, I'm Sangharsha Sapkota 👋
 
-**First-year Computer Science Student at Leeds Beckett University**
+**BSc (Hons) Computer Science Student at Leeds Beckett University**
 
-📍 Leeds, United Kingdom
-
-[LinkedIn](https://www.linkedin.com/in/neparsha/) • [GitHub](https://github.com/neparsha) • [Discord](https://discord.com/users/YOUR_USER_ID)
+Leeds, United Kingdom · [LinkedIn](https://www.linkedin.com/in/neparsha/) · [GitHub](https://github.com/neparsha)
 
 ## About Me
 
-I am a first-year Computer Science student interested in Artificial Intelligence and Software Development. I enjoy exploring new technologies, solving problems and building practical projects to improve my programming skills.
+I am a first-year Computer Science student with an interest in Artificial Intelligence and Software Development. I enjoy solving problems, exploring new technologies and developing my understanding of how software works.
 
 ## Education
 
-- **BSc (Hons) Computer Science**
-- [Leeds Beckett University](https://www.leedsbeckett.ac.uk/), United Kingdom
-- 2026 – Present
+**BSc (Hons) Computer Science**  
+[Leeds Beckett University](https://www.leedsbeckett.ac.uk/), United Kingdom  
+2026 – Present
 
-## Technical Skills
+## Learning Goals
 
-| Category | Skills |
-|----------|--------|
-| Programming | Python |
-| Version Control | Git and GitHub |
-| Development Tools | VS Code, Jupyter Notebook |
-| File Handling | CSV, JSON, TXT |
-| Other Skills | Markdown, Linux Fundamentals |
-
-## My Projects
-
-- **Personal Expense Tracker** – A Python application for managing daily expenses and monthly budgets.
-- **[Python Learning Journey](https://github.com/neparsha/python-learning-journey)** – A collection of Python exercises and beginner projects.
-
-## My Learning Goals
-
-- Improve my Python programming skills.
+- Strengthen my understanding of computer science fundamentals.
 - Explore Artificial Intelligence and Machine Learning.
 - Learn Data Structures and Algorithms.
-- Build real-world software applications.
-- Develop stronger problem-solving skills.
+- Develop practical software development skills.
+- Contribute to open-source projects.
